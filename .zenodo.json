@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20463: Nutrition-Sensitive Value Chains, Post-Harvest Loss Preservation, Affordability, and Biofortification Supermodularity",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20463: Nutrition-Sensitive Value Chains (Allen & de Brauw, Global Food Security 2018)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "nutrition",
+    "food-security",
+    "public-health",
+    "hlth-20463"
+  ]
+}
