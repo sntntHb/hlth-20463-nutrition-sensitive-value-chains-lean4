@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20463: Nutrition-Sensitive Value Chains, Post-Harvest Loss Preservation, Affordability, and Biofortification Supermodularity"
+title: "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20463: Nutrition-Sensitive Value Chains, Post-Harvest Loss Preservation, Affordability, and Biofortification Supermodularity"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20463-nutrition-sensitive-value-chains-lean4"
 license: MIT
 version: "1.0.0"

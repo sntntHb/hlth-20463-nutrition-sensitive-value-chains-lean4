@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20463: Nutrition-Sensitive Value Chains, Post-Harvest Loss Preservation, Affordability, and Biofortification Supermodularity",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20463: Nutrition-Sensitive Value Chains (Allen & de Brauw, Global Food Security 2018)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20463: Nutrition-Sensitive Value Chains, Post-Harvest Loss Preservation, Affordability, and Biofortification Supermodularity",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20463</strong> (Summer L. Allen and Alan de Brauw, <em>Nutrition sensitive value chains: Theory, progress, and open questions</em>, <em>Global Food Security</em>, Vol. 16, pp. 22–28, 2018, DOI: 10.1016/j.gfs.2017.07.002), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Nutrition-Sensitive Value Chains, Post-Harvest Loss Preservation, Affordability, and Biofortification Supermodularity</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>postharvest_loss_nutrient_preservation</code> shows that for scale <code>Y &gt; 0</code>, increasing <code>l1</code> to <code>l0</code> (<code>l1 &lt; l0</code>) reduces residual burden <code>Y(1 − l1)</code> by <code>Y(l0 − l1) &gt; 0</code>; (2) <code>nutrient_price_affordability_threshold</code> (nutrient price affordability threshold) establishes <code>B / p1 − B / p0 = (B · (p0 − p1)) / (p0 · p1) ∧ B / p0 &lt; B / p1</code>; (3) <code>biofortification_supply_demand_supermodularity</code> (biofortification supply demand supermodularity) establishes <code>(d + dd) · (q + dq) − d · q = d · dq + q · dd + dd · dq ∧ d · dq + q · dd &lt; (d + dd) · (q + dq) − d · q</code>; (4) <code>value_chain_micronutrient_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; H i · u0 i) &lt; finSum (fun i =&gt; H i · u1 i)</code>). A concrete exact-rational witness <code>nutrition_value_chain_witness</code> over <code>RatQ</code> verifies <code>Y = 100, l0 = 3/10, l1 = 1/10, B = 60, p0 = 3, p1 = 2</code> satisfying <code>Y·(1 − l1) − Y·(1 − l0) = 20 ∧ B / p1 − B / p0 = 10</code>.</p><p>All proofs are machine-checked in <code>NutritionSensitiveValueChainsResolution.lean</code> (1,185 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20463-nutrition-sensitive-value-chains-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "food-security",
     "public-health",
     "hlth-20463"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.gfs.2017.07.002",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
